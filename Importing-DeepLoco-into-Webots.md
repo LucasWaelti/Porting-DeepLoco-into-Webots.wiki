@@ -37,9 +37,9 @@ Jump to a section:
 
 Download the repository on your machine **as well as** the `library` folder that can be found [here](https://github.com/xbpeng/DeepTerrainRL/releases). It can be found from the main repository under `Closed Issues: "Where is the external folder?"` too.
 
-### Get The Project To Run
+You need to install CUDA on your machine. It can be downloaded from [here](https://developer.nvidia.com/cuda-downloads). 
 
-You also need to install CUDA on your machine. It can be downloaded from [here](https://developer.nvidia.com/cuda-downloads). 
+### Get The Project To Run
 
 #### DeepLoco.exe
 
