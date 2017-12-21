@@ -28,6 +28,8 @@ Jump to a section:
 	- [**Known issues**](#Issues)
 - [Architecture of The Learning Process](#Archi)
 
+---------------------------------------------------------
+
 <a name="Downloading"></a>
 ## Downloading the project from the GitHub repository
 
