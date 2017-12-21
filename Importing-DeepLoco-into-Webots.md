@@ -1,5 +1,3 @@
-# Importing DeepLoco into Webots
-
 The DeepLoco project was implemented by searchers of the **University of British Columbia** (Vancouver, Canada):
 
 - [Website](http://www.cs.ubc.ca/~van/papers/2017-TOG-deepLoco/)
